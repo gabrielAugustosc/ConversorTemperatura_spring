@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <h1>Conversor de emperatura</h1>
+    <form th:action="@{/conversor}" method="post" >
+        <lab>Temperatura</lab>
+        <input type="number" name="celsius" placeholder="Ex: 12.5">
+        <button type="submit">Enviar</button>
+    </form>
+    <p><strong th:text="${celsius}"/>°C = <strong th:text="${fahrenheit}"/>°F</p>
+</body>
+</html>
